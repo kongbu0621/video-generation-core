@@ -1,0 +1,21 @@
+{
+  "name": "video-generation-core",
+  "description": "通用 AI 视频生成",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "demo.mjs",
+    "docs/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check index.mjs && node --test test.mjs",
+    "test": "node --test test.mjs",
+    "demo": "node demo.mjs"
+  }
+}
